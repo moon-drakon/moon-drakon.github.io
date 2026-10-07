@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://moon-drakon.github.io/sitemap.xml
