@@ -55,7 +55,7 @@
       "@id": "https://moon-drakon.github.io/#profile",
       "url": "https://moon-drakon.github.io/",
       "name": "Shibli Rahman Moon (moon-drakon) · Software Engineer",
-      "dateModified": "2026-10-08",
+      "dateModified": "2026-12-26",
       "isPartOf": { "@id": "https://moon-drakon.github.io/#website" },
       "mainEntity": { "@id": "https://moon-drakon.github.io/#person" }
     },
@@ -210,6 +210,13 @@
 <section aria-labelledby="projects">
   <h2 id="projects">Projects</h2>
   <ul class="items">
+    <li class="item">
+      <div class="head"><h3>Checkout Drill</h3><span class="meta">TypeScript</span></div>
+      <p>A fake payment gateway that fails on purpose, and a report that shows which failures a shop handles wrongly. It covers a duplicate webhook, a timeout after charge, a false success page, and a wrong amount.</p>
+      <p class="fact">The naive demo shop fails all four drills. The safe one passes all four. 92 automated tests.</p>
+      <ul class="stack"><li>NestJS</li><li>Next.js</li><li>PostgreSQL (PGlite)</li><li>Vitest</li><li>GitHub Actions</li></ul>
+      <a class="go" href="/checkout-drill/">Open the report</a>
+    </li>
     <li class="item">
       <div class="head"><h3>TakaTrail</h3><span class="meta">Java · Team of three</span></div>
       <p>A multi-user desktop app for tracking income and expenses, setting monthly budgets, and viewing reports and charts. Passwords use PBKDF2 with a random salt per user.</p>
